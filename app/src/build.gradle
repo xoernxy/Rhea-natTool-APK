@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.rhea.inattool'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.rhea.inattool"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
