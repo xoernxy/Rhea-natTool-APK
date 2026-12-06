@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rhea İnat Tool</string>
+    <string name="aciklama">Discord\'da klavye açıkken hazır mesaj butonu gösterir, seçtiğin mesajı yazıp gönderir.</string>
+</resources>
